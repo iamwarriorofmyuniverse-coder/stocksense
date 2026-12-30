@@ -34,7 +34,7 @@ jobs:
 
       - name: Generate synthetic dataset for CI
         run: |
-          python -m src.data.synthetic --output-dir data/synthetic --num-days 120 --num-stores 2 --num-items 20
+          python -m src.data.synthetic --output-dir data/synthetic --num-days 180 --num-stores 2 --num-items 20
 
       - name: Run unit and leakage test suite (Pytest)
         run: |
